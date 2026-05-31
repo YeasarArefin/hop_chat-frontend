@@ -10,6 +10,7 @@ import { useCurrentUser } from "@/lib/userContext";
 import { avatarGradient, cn } from "@/lib/utils";
 import { AlertTriangle, LogOut, MessageCircle } from "lucide-react";
 import { useRouter } from "next/navigation";
+import NotificationDropdown from "@/components/NotificationDropdown";
 import { useEffect, useState } from "react";
 
 export default function UsersPage() {
@@ -161,7 +162,7 @@ export default function UsersPage() {
 
             <span className="text-border">|</span>
             <ThemeToggle />
-
+            <NotificationDropdown />
             <Button
               variant="ghost"
               size="icon"

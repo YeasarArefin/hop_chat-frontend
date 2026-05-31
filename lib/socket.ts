@@ -5,13 +5,7 @@ const BACKEND_URL =
 
 let socket: Socket | null = null;
 
-/**
- * Whether the current browser tab has successfully completed a `user:join`
- * handshake in this JavaScript session (i.e. since the last page load).
- *
- * Reset to `false` when the socket disconnects — so after any network drop
- * or page reload the next caller knows it must re-join before opening a chat.
- */
+
 let _hasJoinedSession = false;
 
 export function hasJoinedSession(): boolean {
